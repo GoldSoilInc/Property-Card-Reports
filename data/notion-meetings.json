@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-02T21:01:59.141919+00:00",
+  "lastSynced": "2026-12-03T21:26:12.945294+00:00",
   "transactionPropertyName": "Transaction",
   "databaseId": "b90c1ecab1f9414cbf4792ac34126d00",
   "byTransaction": {
@@ -385,7 +385,16 @@
           "type": "Pricing Meeting",
           "date": "2026-11-18",
           "label": "📊 Pricing Meeting — 2026-11-18",
-          "bullets": [],
+          "bullets": [
+            "🏷️ TR-SC-068119 · Humphreys County / The Woodlands of Nashville, TN · 6.18 acres · LDS 6.6",
+            "PRICING DECISION",
+            "Final list price: $45,900 after a $1,000 drop · Contract price $40,000 · Floor/min spread not stated.",
+            "Strategy: Price through the HOA objection and continue qualified-lead outreach.",
+            "RATIONALE",
+            "Comps: Not stated.",
+            "Demand thesis: Campaigns produced no appointment; the HOA restrictions are the dominant objection.",
+            "PROPERTY SHORTCOMINGS"
+          ],
           "blockId": "fbe0bd65-db0b-8248-a2c4-8121d95f7446"
         },
         {
@@ -2121,11 +2130,7 @@
           "type": "Portfolio Review",
           "date": "2026-06-10",
           "label": "📊 Portfolio Review — 2026-06-10",
-          "bullets": [
-            "🏷️ TR-SC-065991 · Closer: Gabriel Santos",
-            "THIS WEEK'S DECISIONS\nReviewed — no change (offer extension in progress; waiting on seller).",
-            "🎤 Source: https://app.fireflies.ai/view/01KT6ZRFPMKDE5R12NBFSS7JWC"
-          ],
+          "bullets": [],
           "blockId": "6b8b0056-079e-4ee7-991b-8bc01f4258a5"
         },
         {
