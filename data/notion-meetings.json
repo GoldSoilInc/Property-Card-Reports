@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-03T21:26:12.945294+00:00",
+  "lastSynced": "2026-12-04T10:59:39.859088+00:00",
   "transactionPropertyName": "Transaction",
   "databaseId": "b90c1ecab1f9414cbf4792ac34126d00",
   "byTransaction": {
@@ -2130,7 +2130,11 @@
           "type": "Portfolio Review",
           "date": "2026-06-10",
           "label": "📊 Portfolio Review — 2026-06-10",
-          "bullets": [],
+          "bullets": [
+            "🏷️ TR-SC-065991 · Closer: Gabriel Santos",
+            "THIS WEEK'S DECISIONS\nReviewed — no change (offer extension in progress; waiting on seller).",
+            "🎤 Source: https://app.fireflies.ai/view/01KT6ZRFPMKDE5R12NBFSS7JWC"
+          ],
           "blockId": "6b8b0056-079e-4ee7-991b-8bc01f4258a5"
         },
         {
